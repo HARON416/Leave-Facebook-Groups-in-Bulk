@@ -1,0 +1,24 @@
+curl 'https://web.facebook.com/api/graphql/' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'content-type: application/x-www-form-urlencoded' \
+  -b 'c_user=61584948663653; wd=1920x993; datr=vGutaa4tNjAlcDGrMXk4CrKm; sb=z2utaQu9e5A8EUybpoM_wBle; xs=18%3AJikaysFlTK4RlQ%3A2%3A1772973328%3A-1%3A-1%3A%3AAcxClccAL1Ru5G6Psly_kqgzvnpWlaC9W6pd3u8MKQ; presence=C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1772975680135%2C%22v%22%3A1%7D; fr=1mO0jLEniMe1J19C5.AWf-rtW4GT7aT02po9Y0IjJFzAzV-Gg6iSGAXf-NDVP7wRWPoZQ.BprW0T..AAA.0.0.BprXY2.AWcJDl10XreMu3pDH53S-2IVrrQ' \
+  -H 'origin: https://web.facebook.com' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://web.facebook.com/groups/joins/?nav_source=tab&ordering=viewer_added' \
+  -H 'sec-ch-prefers-color-scheme: dark' \
+  -H 'sec-ch-ua: "Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"' \
+  -H 'sec-ch-ua-full-version-list: "Not:A-Brand";v="99.0.0.0", "Google Chrome";v="145.0.7632.159", "Chromium";v="145.0.7632.159"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-model: ""' \
+  -H 'sec-ch-ua-platform: "Linux"' \
+  -H 'sec-ch-ua-platform-version: ""' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36' \
+  -H 'x-asbd-id: 359341' \
+  -H 'x-fb-friendly-name: GroupsCometAllJoinedGroupsSectionPaginationQuery' \
+  -H 'x-fb-lsd: SbDwfm06BxrSA1e9rWRATu' \
+  --data-raw 'av=61584948663653&__aaid=0&__user=61584948663653&__a=1&__req=n&__hs=20520.HCSV2%3Acomet_pkg.2.1...0&dpr=1&__ccg=MODERATE&__rev=1034740716&__s=gh87i0%3Aftugze%3Ahd70on&__hsi=7614872555211164903&__dyn=7xeUjGU5a5Q1ryaxG4Vp41twWwIxu13wFwhUngS3q2ibwNw9G2Sawba1DwUx60GE3Qwb-q7oc81EEc87m221Fwgo9oO0n24oaEnxO0Bo7O2l2Utwqo31wiE4u9x-3m1mzXw8W58jwGzEaE5e3ym2SU4i5oe8cEW4-5pUfEe88o4Wm7-2K0-obUG2-azqwt8eo5d0bS1LyUaUbGxe6Uak0zU8oC1Hg6C13xecwBwWzUlwEKufxamEbbxG1fBG2-0P8461wweW2K3abxG6E2Uw&__csr=gsZOggghn2IALd8kZ8KhNdEGd49ilbkPbItivHAfnbAbpaqArflkAJbqnHVkAJbilvn8Cy5cKy4amHaUGGDG-Ey9_gO8yGjAUXDGnAhp69GiWCDV9oKq4XSiHG4ESijAzVExqhULDCQKEKjzpQ4okLwzgqyoGmcxal1rzEG7olGbx68CzUvxV3efwJy8dut1C1jzEtDypUrKeyqG8x6ubwxKUnCxGeDwCwgE5W3W8BxfwIgszUhyp8gy8bkii4o22G78ox-6opAwTK1cx5wKz9Ea9EO3G48eUO0xA7U2cxu3u1tg6e1fVaz8owAw5cwMxi9U4G0srwfy0jC0pa2u08p86E09CUsw0Whw9e08_w1ot7gKay40uq037i00Yl8Bm0ri0Me0CU1xVS0pZ0j8qylwaF0dm1bw7gw3_k0xoao2VyUSawSwRxq0nmdyE24xy05BU081p30eila04KEqO0Cw1aB06Dw3lo04ii1Ng0nQAwfO5U0Wi04JE5F018e05lQ0R8iw7NwiOwg80jAo&__hsdp=gjiSCy0Axd118HNO54cAWA48P4hp4Cy2pb2kPAqHcMyAhc8cgzGA8i1oCi88xiOkxcG9N4vF8yhbF5lapAnC8GQOihb4hAfOP5xlMz441mv9b8wSgh2ssEyBEDp21yci8Gy8C44aLzaKhxNAhcmp2XhqplJuyI9-Kt4jAt5iCqojGmQ4Q8zxrK22tXyub-iHCj188p0ly8TgszEAk98qsgpaOy8BxaaBb645QKl9KaFqc8GGoSpoR1a2mgU94qcyA5rgyl2aLm85zXzy5BxoQUgykESWDy9kiEW9CDl2ohzVOd0IxWEme4kUPz9E8u2Dybxm3e2t1WeyUnzUyE4ecDAzE8BIjgsK2qdwiocdiyWxu1txW5i6yUmgO1uwBgqyo5C7U36waG320DU2Hg4a0-UfEa8vxy0jucxy5iwTw2e8dU25wvGweG2y4U9Cq0P8do13ouwbO1uzU4615wbS0ju0ka0CoeU2iwfq2u0l20AE4i0aUw1g204iE3dw2iQ1nwt83tw9a0YE1M81fU4a0adw8C2-0mO0a_weu0f7wpE5-0vO0lS&__hblp=0HwmU3nwFw4ghGK12xi0G82qwjEgxym0W82cwdWcwGwrU1eo4bwmotwAxu6U9p8mw9e16yazU3ew5QwdC9w50wdK0DU2AGi12wfK3W2y7Uowqo2Aw9Z1W08pwko6K0wo2iwlUf8pw30E1J81dU7a0IEswxw9J1q0AE4G0GU9U2awdO1Xwh81Co17EgwbW1ew3REG083ws87-17Aw48who27wby0Mag8U2Fg5u1QwywbG8w8C0YEdo1yE1fU9Erw2zogx6bwBxa264EsUbo1f80H-0A8G0TE3XCw8e0nu3m1CwGxm7ErAyE1Q8W0kW321_w&__sjsp=gjiSCy0Axd118HNO54cFaA48P4hp4AO2p94j4bGV6GPc8F4j2348WF24wlqp8wyjSKJcGOAH4htWIzyahliCp5Vy5QOihb4h5MExcJkq5n2cgg5pYAIy3p149NOyamhowwozb868ggG4GKm7UG4A48gmWxW8Dh98x5KpFxedwnVTxS0hy581U8cUbE2mwue0_o-8weO0ny060E0kBG&__comet_req=15&fb_dtsg=NAfuG7sGDrft6tX1j-E7OkgLmjRiBu-MfKnYqq3PVue6Q0F9WGPt1AA%3A18%3A1772973328&jazoest=25358&lsd=SbDwfm06BxrSA1e9rWRATu&__spin_r=1034740716&__spin_b=trunk&__spin_t=1772975678&__crn=comet.fbweb.CometGroupsJoinsRoute&fb_api_caller_class=RelayModern&fb_api_req_friendly_name=GroupsCometAllJoinedGroupsSectionPaginationQuery&server_timestamps=true&variables=%7B%22count%22%3A20%2C%22cursor%22%3A%22AQHSIkTTgFfqyq5W_GI3X25pDAy0T8wpmZcjxVgi2Dfc1An1HlmEK0aVi36sqLkCID2i8WQcxDQDw_gULZQeOr32pQ%22%2C%22ordering%22%3A%5B%22viewer_added%22%5D%2C%22scale%22%3A1%7D&doc_id=9974006939348139'
+
