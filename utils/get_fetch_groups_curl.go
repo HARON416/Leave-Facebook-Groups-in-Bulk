@@ -148,15 +148,18 @@ func GetFetchGroupsCurl(page *rod.Page) string {
 
 	go router.Run()
 
-	// page.MustElement(`div[aria-haspopup="menu"]`).MustClick()
-	// page.MustWaitLoad().MustWaitDOMStable()
-	// sortCard := page.MustElement(`div[aria-label="Sort joined groups"]`)
-	// sortCard.MustElements(`div[role="menuitemradio"]`)[0].MustClick()
-	// page.MustWaitLoad().MustWaitDOMStable()
-
-	for range 3 {
-		page.Mouse.MustScroll(0, 1000)
+	elements := page.MustElements(`div[aria-haspopup="menu"]`)
+	for _, el := range elements {
+		if el.MustText() == "Sort" {
+			el.MustClick()
+			page.MustWaitLoad().MustWaitDOMStable()
+		}
 	}
+	fmt.Println("Sort button clicked")
+	sortCard := page.MustElement(`div[aria-label="Sort joined groups"]`)
+	sortCard.MustElements(`div[role="menuitemradio"]`)[0].MustClick()
+	page.MustWaitLoad().MustWaitDOMStable()
+	fmt.Println("Groups sorted...")
 
 	return capturedCurl
 }

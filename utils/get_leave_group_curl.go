@@ -205,7 +205,8 @@ func GetLeaveGroupCurl(page *rod.Page) string {
 	page.MustWaitLoad().MustWaitDOMStable()
 
 	fmt.Println("🖱️  Clicking confirm Leave group button...")
-	page.MustElement(`div[aria-label="Leave group"]`).MustClick()
+	fmt.Println(page.MustElement(`div[aria-label="Leave Group"]`).MustHTML())
+	page.MustElement(`div[aria-label="Leave Group"]`).MustClick()
 	page.MustWaitLoad().MustWaitDOMStable()
 
 	// Wait for the mutation to be captured
